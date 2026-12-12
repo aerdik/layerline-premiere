@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
-  "notes": "Katman sekmesi: callout, pin, ok, alan, yazı; cam etiket; hepsini tek şeffaf klip render; müşteri kartı; toplu stil ve toplu hız rampası; geri al ve sürüm geçmişi.",
+  "version": "0.6.0",
+  "notes": "Bağlantı onarımı: Premiere panelin ağ isteğini engellerse panel yardımcıyla dosya üzerinden konuşur. Sistem'de yardımcıyı başlat, yeniden başlat, durdur ve Bağlantıyı test et. Güncelleme sonrası Premiere'i yeniden başlatma düğmesi, başlıkta sürüm. Katman: ikon rozetleri, Instagram güvenli alanı, 9:16 uyarlama, kısayollar.",
   "installer": {
-    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v0.5.0/LayerlinePremiere_Kurulum_0.5.0.exe",
-    "sha256": "6d1212486319b8ffe5de332e0c8f2a8ab46ad382cb69c8fa769b8d9c7476c70e",
-    "size": 145858048
+    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v0.6.0/LayerlinePremiere_Kurulum_0.6.0.exe",
+    "sha256": "d6aa43a48c729feb91bff24cf95c211bd36715a647b4e235b8bc92c5e71018a1",
+    "size": 145351168
   },
   "content": []
 }
