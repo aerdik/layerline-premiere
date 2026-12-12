@@ -1,0 +1,10 @@
+{
+  "version": "0.4.1",
+  "notes": "Panel içi güncelleme, eski sürüme dönüş, kompakt arayüz",
+  "installer": {
+    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v0.4.1/LayerlinePremiere_Kurulum_0.4.1.exe",
+    "sha256": "0706981fddaf6a8b569974a021ad96b8bf2a694731cb574c1259b9b8601b65f7",
+    "size": 145285120
+  },
+  "content": []
+}
