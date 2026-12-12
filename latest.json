@@ -1,10 +1,16 @@
 {
-  "version": "0.6.0",
-  "notes": "Bağlantı onarımı: Premiere panelin ağ isteğini engellerse panel yardımcıyla dosya üzerinden konuşur. Sistem'de yardımcıyı başlat, yeniden başlat, durdur ve Bağlantıyı test et. Güncelleme sonrası Premiere'i yeniden başlatma düğmesi, başlıkta sürüm. Katman: ikon rozetleri, Instagram güvenli alanı, 9:16 uyarlama, kısayollar.",
+  "version": "0.7.0",
+  "notes": "Güncelleme yardımcıyla adım adım ve sessiz kurulur (Sistem'de günlük). Yardımcı penceresiz çalışır, saatin yanında simgesi var, Windows açılınca arka planda başlar (Sistem'den kapatılabilir). Yardımcı kapalıyken çizim, sade önizleme ve 2D takip panelde çalışır. 0.7.0'dan sonra panel güncellemeleri Premiere kapanmadan uygulanır. Hız eğrisi kütüphanesi.",
   "installer": {
-    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v0.6.0/LayerlinePremiere_Kurulum_0.6.0.exe",
-    "sha256": "d6aa43a48c729feb91bff24cf95c211bd36715a647b4e235b8bc92c5e71018a1",
-    "size": 145351168
+    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v0.7.0/LayerlinePremiere_Kurulum_0.7.0.exe",
+    "sha256": "412f8ba5987bd28a3e3f36de22711132dc280a7b0312d944e89918a7a892ad4f",
+    "size": 146208256
+  },
+  "panel": {
+    "version": "0.7.0",
+    "url": "https://raw.githubusercontent.com/aerdik/layerline-premiere/main/paket/panel_0.7.0.json",
+    "sha256": "50779b172feb48851bb17dd83af019c6ed0bcb8446a96f08603b97245a129921",
+    "shell_min": "0.7.0"
   },
   "content": []
 }
