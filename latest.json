@@ -1,15 +1,15 @@
 {
-  "version": "0.8.0",
-  "notes": "Yeni profesyonel panel: menü solda, temalar, kişiselleştirilebilir Ayarlar sayfası, seçeneklerin üstüne gelince animasyonlu öğretici kartlar. Ayrı büyük pencerede Takip stüdyosu (Mocha gibi yüzey ve nokta takibi). Hızlı callout ve hızlı bağla tek düğme. Stil tarayıcı, marker'lardan otomatik callout/yazı, teslim paketi.",
+  "version": "1.0.1",
+  "notes": "Kolay ekran: panel tek sayfayla açılır, 3 büyük adım (3D takibi başlat, Callout / 3D pin / Klibi bağla, Uygula). Yazılar büyük ve okunaklı, takip bitince kendiliğinden seçilir. Planın tüm özellikleri içinde: sese göre ikon, marker'dan katman, Nereye track seçimi, Layerline kart al/ver, asistan skill paketi, Neon'a bağla.",
   "installer": {
-    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v0.8.0/LayerlinePremiere_Kurulum_0.8.0.exe",
-    "sha256": "f06c6de81a5242334eee2ecdc2ca8791402554a2c41b5a9c9c1a5207aff09533",
-    "size": 146777088
+    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v1.0.1/LayerlinePremiere_Kurulum_1.0.1.exe",
+    "sha256": "59a069efc939ea2b76348c06b98965d57a51eeea4c0989d48face063409efc6f",
+    "size": 146930688
   },
   "panel": {
-    "version": "0.8.0",
-    "url": "https://raw.githubusercontent.com/aerdik/layerline-premiere/main/paket/panel_0.8.0.json",
-    "sha256": "0de6a39f141eb6dd879fdbc259c3a9f7263f8cb5069ab44ad9e4c39fd7cac5ef",
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/aerdik/layerline-premiere/main/paket/panel_1.0.1.json",
+    "sha256": "2f1248a289203ebc6a2c3bafa2cacb7840855145d7232ebc92d6a930672b5e8e",
     "shell_min": "0.7.0"
   },
   "content": []
