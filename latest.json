@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "notes": "Kolay ekran: panel tek sayfayla açılır, 3 büyük adım (3D takibi başlat, Callout / 3D pin / Klibi bağla, Uygula). Yazılar büyük ve okunaklı, takip bitince kendiliğinden seçilir. Planın tüm özellikleri içinde: sese göre ikon, marker'dan katman, Nereye track seçimi, Layerline kart al/ver, asistan skill paketi, Neon'a bağla.",
+  "version": "1.0.2",
+  "notes": "Okunaklı panel: yazı boyu seçilebilir (Kolay sayfasında A / A+ / A++, Ayarlar'da da). Varsayılan Büyük: ana yazı 17 punto, gri yazılar neredeyse beyaz, düğmeler daha büyük. Takip stüdyosu penceresinin yazıları da büyüdü. 1.0.1'in Kolay ekranı ve planın tüm özellikleri içinde.",
   "installer": {
-    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v1.0.1/LayerlinePremiere_Kurulum_1.0.1.exe",
-    "sha256": "59a069efc939ea2b76348c06b98965d57a51eeea4c0989d48face063409efc6f",
-    "size": 146930688
+    "url": "https://github.com/aerdik/layerline-premiere/releases/download/v1.0.2/LayerlinePremiere_Kurulum_1.0.2.exe",
+    "sha256": "c4772226d04e16fdfc7b1326668e8a68d34058ad788234cd819257bec0dddf22",
+    "size": 146931712
   },
   "panel": {
-    "version": "1.0.1",
-    "url": "https://raw.githubusercontent.com/aerdik/layerline-premiere/main/paket/panel_1.0.1.json",
-    "sha256": "2f1248a289203ebc6a2c3bafa2cacb7840855145d7232ebc92d6a930672b5e8e",
+    "version": "1.0.2",
+    "url": "https://raw.githubusercontent.com/aerdik/layerline-premiere/main/paket/panel_1.0.2.json",
+    "sha256": "9273227d312d3969a6628c0eac0b4980302b409b6668a42aa0940932b7760599",
     "shell_min": "0.7.0"
   },
   "content": []
